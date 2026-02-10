@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Signup page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .signup-box {
+            background: white;
+            padding: 25px;
+            width: 330px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 12px rgba(0,0,0,0.2);
+        }
+
+        .signup-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #007bff;
+            outline: none;
+            box-shadow: 0px 0px 5px rgba(0,123,255,0.4);
+        }
+
+        input[type="button"] {
+            margin-top: 15px;
+            background: #007bff;
+            color: white;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        input[type="button"]:hover {
+            background: #0056b3;
+        }
+
+        .login-link {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="signup-box">
+        <h2>Signup</h2>
+
+        <form onsubmit="return false">
+            <label for="fullname">Fullname :</label>
+            <input type="text" id="fullname">
+
+            <label for="Email">Email :</label>
+            <input type="email" id="Email">
+
+            <label for="mobile">Mobile :</label>
+            <input type="tel" id="mobile">
+
+            <label for="password">Password :</label>
+            <input type="password" id="password">
+
+            <input type="button" value="Create Account" onclick="signupUser()">
+
+            <div class="login-link">
+                Already have an account?
+                <a href="login.html">Login Here</a>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        function signupUser() {
+            let name = document.getElementById("fullname").value;
+            let email = document.getElementById("Email").value;
+            let mobile = document.getElementById("mobile").value;
+            let password = document.getElementById("password").value;
+
+            // REGEX patterns
+            let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            let mobilePattern = /^[6-9]\d{9}$/;
+            let passwordPattern = /^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&]).{6,}$/;
+
+            // VALIDATION
+            if (name.trim() === "") {
+                alert("Name cannot be empty!");
+                return;
+            }
+
+            if (!emailPattern.test(email)) {
+                alert("Invalid Email! Example: example@gmail.com");
+                return;
+            }
+
+            if (!mobilePattern.test(mobile)) {
+                alert("Invalid Mobile Number! Must start with 6/7/8/9 and be 10 digits.");
+                return;
+            }
+
+            if (!passwordPattern.test(password)) {
+                alert("Weak Password! Must contain letters, numbers & special characters.");
+                return;
+            }
+
+            // Create user object
+            let newUser = { name, email, mobile, password };
+
+            let users = JSON.parse(localStorage.getItem("users")) || [];
+            users.push(newUser);
+
+            localStorage.setItem("users", JSON.stringify(users));
+
+            alert("Account created successfully!");
+
+            // Redirect to login page
+            window.location.href = "login.html";
+        }
+    </script>
+
+</body>
+</html>

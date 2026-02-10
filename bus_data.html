@@ -1,0 +1,1018 @@
+
+var buses = [
+   // from routes from Hyderabad to Vizag 
+    {
+    travels: 'SVR Travels',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '18:20',
+    departure: '18:30',
+    acType: 'AC bus',
+    fare: '1800rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '19:10',
+    departure: '19:25',
+    acType: 'Non AC bus',
+    fare: '1600rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '20:15',
+    departure: '20:30',
+    acType: 'AC bus',
+    fare: '1900rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '17:45',
+    departure: '17:55',
+    acType: 'Non AC bus',
+    fare: '1500rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '21:00',
+    departure: '21:15',
+    acType: 'AC bus',
+    fare: '2000rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '16:30',
+    departure: '16:45',
+    acType: 'Non AC bus',
+    fare: '1550rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '22:05',
+    departure: '22:25',
+    acType: 'AC bus',
+    fare: '2050rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '15:55',
+    departure: '16:10',
+    acType: 'Non AC bus',
+    fare: '1400rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '23:45',
+    departure: '23:55',
+    acType: 'AC bus',
+    fare: '2100rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'HYD',
+    to: 'VZG',
+    arrival: '14:30',
+    departure: '14:50',
+    acType: 'Non AC bus',
+    fare: '1450rs',
+    sleeperType: 'NON sleeper'
+  },
+ //from Vizag to Hyderabad 
+  {
+    travels: 'SVR Travels',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '06:20',
+    departure: '06:30',
+    acType: 'AC bus',
+    fare: '1850rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '07:10',
+    departure: '07:25',
+    acType: 'Non AC bus',
+    fare: '1500rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '08:15',
+    departure: '08:30',
+    acType: 'AC bus',
+    fare: '1950rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '09:45',
+    departure: '09:55',
+    acType: 'Non AC bus',
+    fare: '1520rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '10:00',
+    departure: '10:15',
+    acType: 'AC bus',
+    fare: '2020rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '11:30',
+    departure: '11:45',
+    acType: 'Non AC bus',
+    fare: '1580rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '12:05',
+    departure: '12:25',
+    acType: 'AC bus',
+    fare: '2080rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '13:55',
+    departure: '14:10',
+    acType: 'Non AC bus',
+    fare: '1430rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '15:45',
+    departure: '15:55',
+    acType: 'AC bus',
+    fare: '2120rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'VZG',
+    to: 'HYD',
+    arrival: '16:30',
+    departure: '16:50',
+    acType: 'Non AC bus',
+    fare: '1490rs',
+    sleeperType: 'NON sleeper'
+  },
+ //from Hyderabad to Chennai 
+  {
+    travels: 'SVR Travels',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '20:10',
+    departure: '20:30',
+    acType: 'AC bus',
+    fare: '2100rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '21:00',
+    departure: '21:20',
+    acType: 'Non AC bus',
+    fare: '1900rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '18:40',
+    departure: '18:55',
+    acType: 'AC bus',
+    fare: '2200rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '22:30',
+    departure: '22:45',
+    acType: 'Non AC bus',
+    fare: '1950rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '23:00',
+    departure: '23:15',
+    acType: 'AC bus',
+    fare: '2250rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '19:15',
+    departure: '19:30',
+    acType: 'Non AC bus',
+    fare: '1800rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '17:45',
+    departure: '18:00',
+    acType: 'AC bus',
+    fare: '2300rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '16:30',
+    departure: '16:45',
+    acType: 'Non AC bus',
+    fare: '1750rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '21:45',
+    departure: '22:00',
+    acType: 'AC bus',
+    fare: '2350rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'HYD',
+    to: 'CHENNAI',
+    arrival: '15:50',
+    departure: '16:05',
+    acType: 'Non AC bus',
+    fare: '1690rs',
+    sleeperType: 'NON sleeper'
+  },
+ //from Chennai to Hyderabad 
+
+  {
+    travels: 'SVR Travels',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '06:15',
+    departure: '06:30',
+    acType: 'AC bus',
+    fare: '2150rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '07:00',
+    departure: '07:20',
+    acType: 'Non AC bus',
+    fare: '1850rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '08:30',
+    departure: '08:45',
+    acType: 'AC bus',
+    fare: '2200rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '09:55',
+    departure: '10:10',
+    acType: 'Non AC bus',
+    fare: '1790rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '11:30',
+    departure: '11:45',
+    acType: 'AC bus',
+    fare: '2220rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '12:00',
+    departure: '12:15',
+    acType: 'Non AC bus',
+    fare: '1800rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '14:05',
+    departure: '14:25',
+    acType: 'AC bus',
+    fare: '2290rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '15:55',
+    departure: '16:10',
+    acType: 'Non AC bus',
+    fare: '1700rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '17:45',
+    departure: '17:55',
+    acType: 'AC bus',
+    fare: '2320rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'CHENNAI',
+    to: 'HYD',
+    arrival: '18:30',
+    departure: '18:50',
+    acType: 'Non AC bus',
+    fare: '1720rs',
+    sleeperType: 'NON sleeper'
+  },
+ //from Vizag (VZG) to Bengaluru (Bangalore) 
+
+  {
+    travels: 'SVR Travels',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '18:10',
+    departure: '18:30',
+    acType: 'AC bus',
+    fare: '3200rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '19:25',
+    departure: '19:40',
+    acType: 'Non AC bus',
+    fare: '2800rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '20:55',
+    departure: '21:10',
+    acType: 'AC bus',
+    fare: '3300rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '22:00',
+    departure: '22:20',
+    acType: 'Non AC bus',
+    fare: '2700rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '23:15',
+    departure: '23:30',
+    acType: 'AC bus',
+    fare: '3400rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '17:30',
+    departure: '17:45',
+    acType: 'Non AC bus',
+    fare: '2850rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '16:55',
+    departure: '17:10',
+    acType: 'AC bus',
+    fare: '3500rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '15:40',
+    departure: '15:55',
+    acType: 'Non AC bus',
+    fare: '2600rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '21:45',
+    departure: '22:00',
+    acType: 'AC bus',
+    fare: '3550rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'VZG',
+    to: 'BNG',
+    arrival: '14:25',
+    departure: '14:40',
+    acType: 'Non AC bus',
+    fare: '2650rs',
+    sleeperType: 'NON sleeper'
+  },
+ //from Bengaluru (BNG) to Vizag (VZG) 
+ 
+  {
+    travels: 'SVR Travels',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '06:20',
+    departure: '06:35',
+    acType: 'AC bus',
+    fare: '3250rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '07:15',
+    departure: '07:30',
+    acType: 'Non AC bus',
+    fare: '2850rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '08:45',
+    departure: '09:00',
+    acType: 'AC bus',
+    fare: '3350rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '10:00',
+    departure: '10:15',
+    acType: 'Non AC bus',
+    fare: '2750rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '11:30',
+    departure: '11:45',
+    acType: 'AC bus',
+    fare: '3450rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '12:05',
+    departure: '12:25',
+    acType: 'Non AC bus',
+    fare: '2800rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '13:45',
+    departure: '14:00',
+    acType: 'AC bus',
+    fare: '3550rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '15:10',
+    departure: '15:30',
+    acType: 'Non AC bus',
+    fare: '2650rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '16:45',
+    departure: '17:00',
+    acType: 'AC bus',
+    fare: '3600rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'BNG',
+    to: 'VZG',
+    arrival: '18:25',
+    departure: '18:40',
+    acType: 'Non AC bus',
+    fare: '2700rs',
+    sleeperType: 'NON sleeper'
+  },
+ //from Hyderabad (HYD) to Vijayawada (VJA) 
+
+  {
+    travels: 'SVR Travels',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '07:30',
+    departure: '07:45',
+    acType: 'AC bus',
+    fare: '900rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '08:15',
+    departure: '08:30',
+    acType: 'Non AC bus',
+    fare: '700rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '09:00',
+    departure: '09:15',
+    acType: 'AC bus',
+    fare: '950rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '10:40',
+    departure: '10:55',
+    acType: 'Non AC bus',
+    fare: '650rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '11:20',
+    departure: '11:35',
+    acType: 'AC bus',
+    fare: '980rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '12:05',
+    departure: '12:20',
+    acType: 'Non AC bus',
+    fare: '720rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '13:30',
+    departure: '13:45',
+    acType: 'AC bus',
+    fare: '1000rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '14:15',
+    departure: '14:30',
+    acType: 'Non AC bus',
+    fare: '680rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '15:10',
+    departure: '15:25',
+    acType: 'AC bus',
+    fare: '1050rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'HYD',
+    to: 'VJA',
+    arrival: '16:40',
+    departure: '16:55',
+    acType: 'Non AC bus',
+    fare: '700rs',
+    sleeperType: 'NON sleeper'
+  },
+
+ //from Vijayawada (VJA) to Hyderabad (HYD)
+  {
+    travels: 'SVR Travels',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '06:15',
+    departure: '06:30',
+    acType: 'AC bus',
+    fare: '920rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '07:10',
+    departure: '07:25',
+    acType: 'Non AC bus',
+    fare: '720rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '08:20',
+    departure: '08:35',
+    acType: 'AC bus',
+    fare: '980rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '09:40',
+    departure: '09:55',
+    acType: 'Non AC bus',
+    fare: '690rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '10:30',
+    departure: '10:45',
+    acType: 'AC bus',
+    fare: '1020rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '11:15',
+    departure: '11:30',
+    acType: 'Non AC bus',
+    fare: '735rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '12:30',
+    departure: '12:45',
+    acType: 'AC bus',
+    fare: '1040rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '13:20',
+    departure: '13:35',
+    acType: 'Non AC bus',
+    fare: '710rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '14:15',
+    departure: '14:30',
+    acType: 'AC bus',
+    fare: '1080rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'VJA',
+    to: 'HYD',
+    arrival: '15:40',
+    departure: '15:55',
+    acType: 'Non AC bus',
+    fare: '740rs',
+    sleeperType: 'NON sleeper'
+  },
+
+// from Vizag (VZG) to Vijayawada (VJA)
+  {
+    travels: 'SVR Travels',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '06:30',
+    departure: '06:45',
+    acType: 'AC bus',
+    fare: '700rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '08:15',
+    departure: '08:30',
+    acType: 'Non AC bus',
+    fare: '550rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '09:20',
+    departure: '09:35',
+    acType: 'AC bus',
+    fare: '750rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '10:40',
+    departure: '10:55',
+    acType: 'Non AC bus',
+    fare: '580rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '12:00',
+    departure: '12:15',
+    acType: 'AC bus',
+    fare: '790rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '13:20',
+    departure: '13:35',
+    acType: 'Non AC bus',
+    fare: '620rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '14:50',
+    departure: '15:05',
+    acType: 'AC bus',
+    fare: '810rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '15:40',
+    departure: '15:55',
+    acType: 'Non AC bus',
+    fare: '590rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '17:05',
+    departure: '17:20',
+    acType: 'AC bus',
+    fare: '830rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'VZG',
+    to: 'VJA',
+    arrival: '18:30',
+    departure: '18:45',
+    acType: 'Non AC bus',
+    fare: '600rs',
+    sleeperType: 'NON sleeper'
+  },
+// from Vijayawada (VJA) to Vizag (VZG)
+  {
+    travels: 'SVR Travels',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '07:00',
+    departure: '07:15',
+    acType: 'AC bus',
+    fare: '720rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Kaveri Travels',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '08:25',
+    departure: '08:40',
+    acType: 'Non AC bus',
+    fare: '560rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Orange Travels',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '09:35',
+    departure: '09:50',
+    acType: 'AC bus',
+    fare: '760rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sree Venkata Rama',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '10:45',
+    departure: '11:00',
+    acType: 'Non AC bus',
+    fare: '590rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Morning Star',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '12:10',
+    departure: '12:25',
+    acType: 'AC bus',
+    fare: '800rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Sri Krishna Travels',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '13:30',
+    departure: '13:45',
+    acType: 'Non AC bus',
+    fare: '630rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'APSRTC',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '15:00',
+    departure: '15:15',
+    acType: 'AC bus',
+    fare: '820rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Dolphin Travels',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '15:50',
+    departure: '16:05',
+    acType: 'Non AC bus',
+    fare: '610rs',
+    sleeperType: 'NON sleeper'
+  },
+  {
+    travels: 'Jagan Travels',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '17:20',
+    departure: '17:35',
+    acType: 'AC bus',
+    fare: '840rs',
+    sleeperType: 'Sleeper (2+1)'
+  },
+  {
+    travels: 'Mayuri Travels',
+    from: 'VJA',
+    to: 'VZG',
+    arrival: '18:45',
+    departure: '19:00',
+    acType: 'Non AC bus',
+    fare: '620rs',
+    sleeperType: 'NON sleeper'
+  }];

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    </head>
+    <body>
+        
+        <br>
+        <div id ="toget">
+        
+     </div>
+    </body>
+    <script>
+        var ap = ""
+        let d  = new Date();
+        var time24 = d.getHours();
+        if(time24<=12){
+             ap= "AM";
+        }
+        else if(time24>=12){
+            var time= time24-12;
+        }
+        else{
+            ap = "PM";
+        }
+
+        var time = "Time"+" : "+time + ":" + d.getMinutes() + ":" + d.getSeconds() + ap;
+        console.log(time);
+        document.getElementById("toget").innerHTML = time;
+    
+        
+          
+        
+    </script>
+</html>

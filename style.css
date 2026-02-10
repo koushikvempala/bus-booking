@@ -1,0 +1,210 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #0099ff, #00cc99);
+  padding: 15px 40px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header img {
+  height: 55px;
+  border-radius: 8px;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #002244;
+}
+
+
+.booking-section {
+  max-width: 700px;
+  margin: 50px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.booking-section h2 {
+  color: #0099ff;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin: 15px 0 5px;
+  text-align: left;
+}
+
+select, input[type="date"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+#Searchbutton {
+  margin-top: 25px;
+  background: linear-gradient(90deg, #0099ff, #00cc99);
+  color: #fff;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+#Searchbutton:hover {
+  background: linear-gradient(90deg, #007acc, #00aa77);
+  transform: scale(1.05);
+}
+
+
+.content {
+  width: 85%;
+  max-width: 1000px;
+  margin: 50px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.content section {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.content h2 {
+  color: #0099ff;
+  margin-bottom: 15px;
+}
+
+.content p {
+  font-size: 17px;
+  color: #555;
+}
+
+.content ul {
+  list-style: none;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.content li {
+  margin: 8px 0;
+}
+
+#bookingbutton{
+    margin-top: 15px;
+  background: linear-gradient(90deg, #0099ff, #0cffc2);
+  color: #fff;
+  padding: 9px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: transform 0.2s, background 0.3s;
+
+}
+#bookingbutton{
+    background: linear-gradient(90deg, #007acc, #00aa77);
+  transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #002244;
+  color: #fff;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  margin-top: 60px;
+}
+table {
+  width: 90%;
+  border-collapse: collapse;
+  margin: 30px auto;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #eaf3ff;
+}
+
+
+
+@media (max-width: 768px) {
+  header {
+    padding: 15px 20px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .booking-section {
+    width: 90%;
+  }
+
+  .content {
+    width: 95%;
+    padding: 25px;
+  }
+}
